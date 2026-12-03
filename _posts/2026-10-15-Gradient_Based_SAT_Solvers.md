@@ -105,7 +105,7 @@ We analyze these effects and show that certain transformations can also break ex
 [^numerical-symmetry]: This invariance holds in exact arithmetic. In practice, rounding errors from finite numerical precision may break symmetry over long gradient descent trajectories.
 
 [neurips]: https://neurips.cc/Conferences/2026/Dates
-[paper]: /papers/gradient-based-sat-solvers.pdf
+[paper]: https://arxiv.org/abs/2612.02804
 [fouriersat]: https://arxiv.org/abs/1912.01032
 [gradsat]: https://arxiv.org/abs/2012.07983
 [fastfouriersat]: https://arxiv.org/abs/2308.15020
